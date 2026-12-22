@@ -1,0 +1,6 @@
+{
+  "name": "SONORA",
+  "description": "A modern web-based music streaming player with curated tracks, local audio upload, playlist management, queue control, and persistent preferences.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
